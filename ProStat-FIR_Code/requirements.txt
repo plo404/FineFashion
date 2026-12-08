@@ -1,0 +1,9 @@
+# Validated primary environment: Python 3.10, CPU checks; no installation performed.
+# Select the appropriate official PyTorch wheel index for your hardware.
+torch==2.7.1
+torchvision==0.22.1
+transformers==4.57.6
+numpy==2.2.5
+Pillow==11.3.0
+safetensors==0.8.0
+huggingface-hub==0.36.2
